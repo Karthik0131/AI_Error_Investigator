@@ -1,0 +1,31 @@
+2026-08-18 10:01:13.534 INFO  [db-worker-1] c.company.database.ConnectionManager - Connection acquired from pool connectionId=DB-301 activeConnections=3
+
+2026-08-18 10:01:13.802 INFO  [db-worker-1] c.company.database.QueryExecutor - Executing INSERT INTO orders orderId=ORD-1001
+
+2026-08-18 10:01:14.116 INFO  [db-worker-1] c.company.database.QueryExecutor - Query completed duration=314ms
+
+2026-08-18 10:02:06.359 INFO  [db-worker-2] c.company.database.ConnectionManager - Connection acquired from pool connectionId=DB-302 activeConnections=5
+
+2026-08-18 10:02:06.622 INFO  [db-worker-2] c.company.database.QueryExecutor - Executing INSERT INTO orders orderId=ORD-1002
+
+2026-08-18 10:02:07.003 INFO  [db-worker-2] c.company.database.QueryExecutor - Query completed duration=381ms
+
+2026-08-18 10:04:20.881 INFO  [db-worker-3] c.company.database.ConnectionManager - Connection acquired from pool connectionId=DB-303 activeConnections=8
+
+2026-08-18 10:04:21.144 INFO  [db-worker-3] c.company.database.QueryExecutor - Executing SELECT * FROM customer_profile WHERE customer_id=CUST-503
+
+2026-08-18 10:04:30.902 WARN  [db-worker-3] c.company.database.QueryExecutor - Slow query detected duration=9758ms query=SELECT * FROM customer_profile WHERE customer_id=CUST-503
+
+2026-08-18 10:04:31.224 INFO  [db-worker-4] c.company.database.ConnectionManager - Connection acquired from pool connectionId=DB-304 activeConnections=10
+
+2026-08-18 10:04:31.771 WARN  [db-worker-4] c.company.database.ConnectionManager - Connection pool utilization high activeConnections=10 maxConnections=10
+
+2026-08-18 10:04:36.118 WARN  [db-worker-5] c.company.database.ConnectionManager - Waiting for available database connection waitingRequests=4
+
+2026-08-18 10:04:45.639 WARN  [db-worker-6] c.company.database.QueryExecutor - Slow query detected duration=14320ms query=SELECT * FROM inventory WHERE product_id=PROD-220
+
+2026-08-18 10:04:49.672 ERROR [db-worker-7] c.company.database.ConnectionManager - Unable to acquire database connection after timeout=30000ms
+
+2026-08-18 10:04:55.918 ERROR [db-worker-8] c.company.database.ConnectionManager - Database connection acquisition failed orderId=ORD-1004
+
+2026-08-18 10:04:55.921 ERROR [db-worker-8] c.company.database.ConnectionManager - No connections available activeConnections=10 idleConnections=0 maxConnections=10

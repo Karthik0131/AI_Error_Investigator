@@ -1,0 +1,55 @@
+2026-08-18 10:00:01.102 INFO  [main] c.company.orders.OrderApplication - Starting OrderApplication version 1.0.0
+
+2026-08-18 10:00:03.418 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080
+
+2026-08-18 10:00:05.927 INFO  [main] c.company.orders.OrderApplication - Order service started successfully
+
+2026-08-18 10:01:12.441 INFO  [http-nio-8080-exec-1] c.company.orders.OrderController - Received create order request orderId=ORD-1001 customerId=CUST-501
+
+2026-08-18 10:01:12.689 INFO  [http-nio-8080-exec-1] c.company.orders.OrderService - Validating order orderId=ORD-1001
+
+2026-08-18 10:01:13.104 INFO  [http-nio-8080-exec-1] c.company.orders.PaymentService - Payment authorization completed orderId=ORD-1001
+
+2026-08-18 10:01:13.511 INFO  [http-nio-8080-exec-1] c.company.orders.OrderRepository - Saving order to database orderId=ORD-1001
+
+2026-08-18 10:02:05.223 INFO  [http-nio-8080-exec-3] c.company.orders.OrderController - Received create order request orderId=ORD-1002 customerId=CUST-502
+
+2026-08-18 10:02:05.614 INFO  [http-nio-8080-exec-3] c.company.orders.OrderService - Validating order orderId=ORD-1002
+
+2026-08-18 10:02:06.017 INFO  [http-nio-8080-exec-3] c.company.orders.PaymentService - Payment authorization completed orderId=ORD-1002
+
+2026-08-18 10:02:06.336 INFO  [http-nio-8080-exec-3] c.company.orders.OrderRepository - Saving order to database orderId=ORD-1002
+
+2026-08-18 10:03:14.009 INFO  [http-nio-8080-exec-2] c.company.orders.InventoryService - Inventory reservation completed productId=PROD-220
+
+2026-08-18 10:04:21.871 INFO  [http-nio-8080-exec-4] c.company.orders.OrderController - Received create order request orderId=ORD-1003 customerId=CUST-503
+
+2026-08-18 10:04:22.144 INFO  [http-nio-8080-exec-4] c.company.orders.OrderService - Validating order orderId=ORD-1003
+
+2026-08-18 10:04:22.488 INFO  [http-nio-8080-exec-4] c.company.orders.PaymentService - Payment authorization completed orderId=ORD-1003
+
+2026-08-18 10:04:22.802 INFO  [http-nio-8080-exec-4] c.company.orders.OrderRepository - Saving order to database orderId=ORD-1003
+
+2026-08-18 10:04:35.911 WARN  [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18s204ms).
+
+2026-08-18 10:04:41.337 WARN  [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Pool stats (total=10, active=10, idle=0, waiting=4)
+
+2026-08-18 10:04:49.672 WARN  [HikariPool-1 connection-adder] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Connection is not available, request timed out after 30000ms.
+
+2026-08-18 10:04:52.104 INFO  [http-nio-8080-exec-5] c.company.orders.OrderController - Received create order request orderId=ORD-1004 customerId=CUST-504
+
+2026-08-18 10:04:52.446 INFO  [http-nio-8080-exec-5] c.company.orders.OrderService - Validating order orderId=ORD-1004
+
+2026-08-18 10:04:52.781 INFO  [http-nio-8080-exec-5] c.company.orders.PaymentService - Payment authorization completed orderId=ORD-1004
+
+2026-08-18 10:04:53.190 INFO  [http-nio-8080-exec-5] c.company.orders.OrderRepository - Saving order to database orderId=ORD-1004
+
+2026-08-18 10:04:55.923 ERROR [http-nio-8080-exec-5] c.company.orders.OrderRepository - Failed to save order orderId=ORD-1004
+
+2026-08-18 10:04:55.927 ERROR [http-nio-8080-exec-5] c.company.orders.OrderService - Order processing failed orderId=ORD-1004
+
+2026-08-18 10:04:56.113 ERROR [http-nio-8080-exec-5] o.s.w.s.DispatcherServlet - Request processing failed; nested exception is org.springframework.dao.DataAccessResourceFailureException
+
+2026-08-18 10:04:57.301 INFO  [http-nio-8080-exec-6] c.company.orders.HealthController - Health check requested
+
+2026-08-18 10:04:57.342 INFO  [http-nio-8080-exec-6] c.company.orders.HealthController - Service health status=UP
