@@ -1,6 +1,6 @@
 from sentence_transformers import SentenceTransformer
 
-from vector_store.chroma_store import ChromaStore
+from traditional_rag.vector_store.chroma_store import ChromaStore
 
 
 model = SentenceTransformer("all-MiniLM-L6-v2")

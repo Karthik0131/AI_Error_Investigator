@@ -1,8 +1,8 @@
 from sentence_transformers import SentenceTransformer
 
-from ingestion.loader import load_documents
-from chunking.chunker import chunk_documents
-from vector_store.chroma_store import ChromaStore
+from traditional_rag.ingestion import load_documents
+from traditional_rag.chunking.chunker import chunk_documents
+from traditional_rag.vector_store.chroma_store import ChromaStore
 
 
 print("Loading documents...")

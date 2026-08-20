@@ -1,5 +1,5 @@
-from ingestion.loader import load_documents
-from chunking.chunker import chunk_documents
+from traditional_rag.ingestion.loader import load_documents
+from traditional_rag.chunking.chunker import chunk_documents
 
 
 documents = load_documents("data/raw")
